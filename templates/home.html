@@ -1,0 +1,55 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Data Analysis Application</title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+</head>
+
+<body>
+
+    <h1>DATA ANALYSIS APPLICATION</h1>
+
+    <h2>Upload CSV File</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+
+        {% csrf_token %}
+
+        <input type="file" name="csv_file" accept=".csv" required>
+
+        <button type="submit">Upload CSV</button>
+
+    </form>
+
+    {% if filename %}
+
+        <hr>
+
+        <h3>Uploaded File: {{ filename }}</h3>
+
+        <h2>Select Library</h2>
+
+        <a href="{% url 'pandas' %}">
+            <button type="button">Pandas</button>
+        </a>
+
+        <a href="{% url 'numpy' %}">
+            <button type="button">NumPy</button>
+        </a>
+
+        <a href="{% url 'matplotlib' %}">
+            <button type="button">Matplotlib</button>
+        </a>
+
+    {% endif %}
+
+</body>
+
+</html>

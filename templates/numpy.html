@@ -1,0 +1,71 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>NumPy</title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+</head>
+
+<body>
+
+    <h1>NUMPY OPERATIONS</h1>
+    <a href="/">Home</a>
+
+    <form method="GET">
+
+        <h3>Select Column</h3>
+
+        <select name="column">
+
+            {% for column in columns %}
+
+                <option value="{{ column }}"
+                    {% if column == selected_column %}selected{% endif %}>
+                    {{ column }}
+                </option>
+
+            {% endfor %}
+
+        </select>
+
+        <h3>Select Operation</h3>
+
+        <select name="operation">
+
+            <option value="array">Array</option>
+
+            <option value="sum">Sum</option>
+
+            <option value="average">Average</option>
+
+            <option value="maximum">Maximum</option>
+
+            <option value="minimum">Minimum</option>
+
+        </select>
+
+        <button type="submit">Run</button>
+
+    </form>
+
+    <h2>Result</h2>
+
+    {% if result != None %}
+
+        {{ result }}
+
+    {% endif %}
+
+    <br><br>
+
+    
+
+</body>
+
+</html>

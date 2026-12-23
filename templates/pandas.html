@@ -1,0 +1,55 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Pandas</title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+</head>
+
+<body>
+<a href="/">Home</a>
+    <h1>PANDAS OPERATIONS</h1>
+
+    <form method="GET">
+
+        <select name="operation">
+
+            <option value="display">Display Data</option>
+
+            <option value="head">First 5 Rows</option>
+
+            <option value="tail">Last 5 Rows</option>
+
+            <option value="shape">Shape</option>
+
+            <option value="columns">Columns</option>
+
+            <option value="describe">Description</option>
+
+        </select>
+
+        <button type="submit">View Result</button>
+
+    </form>
+
+    <h2>Result</h2>
+
+    {% if result %}
+
+        {{ result|safe }}
+
+    {% endif %}
+
+    <br><br>
+
+    <a href="/">Home</a>
+
+</body>
+
+</html>
