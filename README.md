@@ -51,12 +51,28 @@
 
 ## Project Structure
 
-- DataAnalytics/ - Main project settings and configuration
-- analysis/ - Main application for data analytics logic
-- templates/ - HTML files for frontend
-- media/ - Uploaded files and datasets
-- db.sqlite3 - Database file
-- manage.py - Django project management file
+```
+Django_Python_Dataanalytics/
+├── .venv/
+├── DataAnalytics/
+├── analysis/
+├── media/
+├── templates/
+├── .gitignore
+├── README.md
+├── db.sqlite3
+└── manage.py
+```
+
+- `.venv/` - Virtual environment folder
+- `DataAnalytics/` - Main project settings and configuration
+- `analysis/` - Main application for data analytics logic
+- `media/` - Uploaded files and datasets
+- `templates/` - HTML files for frontend
+- `.gitignore` - Files to ignore in Git
+- `README.md` - Project description file
+- `db.sqlite3` - Database file
+- `manage.py` - Django project management file
 
 ## What I Learned
 
